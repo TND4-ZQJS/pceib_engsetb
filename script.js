@@ -4,7 +4,7 @@ let score = 0;
 let quotes = [];
 
 // 🔧 CHANGE THIS STRING when you switch to a different question set
-const SET_KEY = 'pceib_setb.json'; // ← Change to 'set2_' or 'set3_' etc. for other sets
+const SET_KEY = 'pceib_setb'; // ← Change to 'set2_' or 'set3_' etc. for other sets
 
 // Load questions
 fetch('pceib_setb.json')

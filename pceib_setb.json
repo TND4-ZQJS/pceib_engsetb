@@ -1,0 +1,662 @@
+[
+  {
+    "questionNumber": 1,
+    "question": "______ insurance contracts are contracts of indemnity.",
+    "options": {
+      "A": "Whole life insurance",
+      "B": "Term insurance",
+      "C": "Endowment insurance",
+      "D": "General"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 2,
+    "question": "Fire Insurance, Workmen's Compensation and ______ are governed by the tariffs formulated by PIAM.",
+    "options": {
+      "A": "Motor Insurance",
+      "B": "Public Liability Insurance",
+      "C": "Boiler Explosion Insurance",
+      "D": "Contractors' All Risk Insurance"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 3,
+    "question": "The basic principles governing the conduct of insurance business are :-\nI) Insurable interest and subrogation\nII) Utmost good faith and indemnity\nIII) Proximate cause and contribution\nIV) Assignment and endorsement",
+    "options": {
+      "A": "I and II only",
+      "B": "II and IV only",
+      "C": "I, II, and III only",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 4,
+    "question": "The ______ Motor Policy covers only third party bodily injury or death.",
+    "options": {
+      "A": "Comprehensive coverage",
+      "B": "Act only coverage",
+      "C": "Third party coverage",
+      "D": "Third party, fire and theft coverage"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 5,
+    "question": "The policy form is",
+    "options": {
+      "A": "the insurance contract",
+      "B": "the evidence of the insurance contract",
+      "C": "a record of the subject matter insured",
+      "D": "a note of the amount of premium due"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 6,
+    "question": "Which of the following statements are correct regarding the general insurance business?\nI) A public liability policy will reimburse the insured for legal costs incurred in defending a claim against the insured by a third party.\nII) A householder's insurance policy is designed to insure the contents of a home or private dwelling.\nIII) Money insurance policy provides cover for loss of money belonging to the insured whilst premises outside business hours.\nIV) If there is surplus to the General Takaful Fund after deducting all operational cost, the surplus shall be shared between the Takaful Company and the participants of the scheme.",
+    "options": {
+      "A": "II and III only",
+      "B": "I and IV only",
+      "C": "I, II and III only",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 7,
+    "question": "Which of the following statements are correct regarding characteristics of general insurance products.\nI) General insurance contracts are short-term contracts with usually varying premiums at renewals\nII) General insurance contracts are contracts of indemnity\nIII) Payment of a claim does not terminate a general insurance contract\nIV) The risk to be insured does not necessarily increase with time",
+    "options": {
+      "A": "I, II and III only",
+      "B": "II, III and IV only",
+      "C": "I, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 8,
+    "question": "All Risks Insurance provides cover for",
+    "options": {
+      "A": "Loss, damage or destruction of the insured property by moth and vermin.",
+      "B": "Loss, damage or destruction of the insured property by wear and tear.",
+      "C": "Loss, damage or destruction of the insured property by fire and theft.",
+      "D": "Loss, damage or destruction of the insured property by fire, theft or any accident or misfortune not specifically excluded."
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 9,
+    "question": "Which of the following is not a factor in the underwriting of a fire insurance risk ?",
+    "options": {
+      "A": "Type of construction",
+      "B": "Type of burglar alarm system",
+      "C": "Nature of goods stored",
+      "D": "Situation of risk"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "question": "Which of the following is not part of the Gross Premium Rate ?",
+    "options": {
+      "A": "Office expenses of the agent",
+      "B": "Office expenses and other overheads of the insurer",
+      "C": "Commissions payable to the agent",
+      "D": "Profit margin for the insurer"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 11,
+    "question": "A Personal Accident policy does not cover death, disablement and / or medical expenses caused",
+    "options": {
+      "A": "by suicide",
+      "B": "by childbirth, miscarriage or pregnancy",
+      "C": "while committing an unlawful act",
+      "D": "all of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 12,
+    "question": "Which of the following statements are false regarding risk assessment, underwriting and rating.\nI) The ultimate objective of underwriting is to maintain existing business.\nII) The construction and occupation of a premises are important underwriting and rating factors in fire classes of insurance.\nIII) Dishonesty and careless of the insured are forms of moral hazard.\nIV) Anti-selection exists where the risk does not represent a randomly selected group as required under the Law of Large Numbers.",
+    "options": {
+      "A": "I only",
+      "B": "II and IV only",
+      "C": "I and III only",
+      "D": "II, III and IV only"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 13,
+    "question": "Which of the following statements are correct regarding the general insurance business?\nI) Vehicles used on public roads should be insured under a motor insurance policy.\nII) Professional indemnity policy covers the policyholder's legal liability arising out of professional negligence committed by him.\nIII) Nuclear risk is a general exclusion under all general insurance policies.\nIV) Workmen's compensation insurance provides an employer with the same sort of cover as would an employers' liability insurance.",
+    "options": {
+      "A": "I and II only",
+      "B": "I, II and III only",
+      "C": "II, III and IV only",
+      "D": "All of the above only"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 14,
+    "question": "Typical benefits provided by Personal Accident Insurance policy includes death benefits, ______ and medical expenses.",
+    "options": {
+      "A": "loss of both eyes and limbs, temporary total disablement from usual occupation",
+      "B": "permanent disablement, temporary disablement",
+      "C": "third party coverage, temporary partial disablement from usual occupation",
+      "D": "permanent disablement, 36 critical illnesses coverage"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 15,
+    "question": "Underwriting can be defined as a process of assessment and selection of risks and",
+    "options": {
+      "A": "issuance of the policy",
+      "B": "issuance of the policy with relevant terms, warranties and conditions",
+      "C": "the determination of premium rates and terms",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 16,
+    "question": "______ can be defined as a process of assessment and selection of risk, and the determination of premium, terms and conditions.",
+    "options": {
+      "A": "Anti-Selection",
+      "B": "Underwriting",
+      "C": "Subrogation",
+      "D": "Rating"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 17,
+    "question": "This section of the policy mentions the parties to the contract.",
+    "options": {
+      "A": "Heading",
+      "B": "Recital Clause",
+      "C": "Conditions",
+      "D": "Attestation Clause"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 18,
+    "question": "All benefits under the fire policy will be forfeited in the following situations EXCEPT",
+    "options": {
+      "A": "claim is fraudulent",
+      "B": "false declarations are made to support claim",
+      "C": "the loss is due to the willful act of the insured",
+      "D": "insured does not submit claim form within 14 days of the date of loss"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 19,
+    "question": "This section of the policy sets out the insured and the circumstances in which the insurer will make payment to the insured.",
+    "options": {
+      "A": "Recital Clause",
+      "B": "Operative Clause",
+      "C": "Conditions",
+      "D": "Attestation Clause"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 20,
+    "question": "The minimum premium charged under a policy for private car is",
+    "options": {
+      "A": "RM 10",
+      "B": "RM 40",
+      "C": "RM 50",
+      "D": "None"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 21,
+    "question": "______ rates are used where there is a lack of large numbers of similarly insured risks or credible statistics.",
+    "options": {
+      "A": "Individual",
+      "B": "Class",
+      "C": "Merit",
+      "D": "Tariff"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 22,
+    "question": "Which of the following statements are some factors which may reveal physical hazards in Fire Insurance.\nI) height of building\nII) type of occupany\nIII) age of proposer\nIV) hobbies",
+    "options": {
+      "A": "I and II only",
+      "B": "II and IV only",
+      "C": "I, II and IV only",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 23,
+    "question": "Which of the following statements are true.\nType of insurance | Minimum premium\nI) Fire policy | 50\nII) Householder policy | 25\nIII) Commercial vehicle | 40\nIV) Workmen Compensation Insurance | 40",
+    "options": {
+      "A": "I only",
+      "B": "II and III only",
+      "C": "I, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 24,
+    "question": "The gross premium rate of general insurance is made up of 4 components. There are :",
+    "options": {
+      "A": "Investment margin, profit margin, commissions margin and contingency margin",
+      "B": "Mortality rate, loading, commissions margin and knock for knock margin",
+      "C": "Pure premium rate, expenses and commissions margin, contingency margin and profit margin",
+      "D": "Profit margin, expenses margin, knock for knock margin and loading"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 25,
+    "question": "Risks with abnormal hazards are acceptable subject to the following underwriting measures.\nI) Risk Improvement\nII) Warranties\nIII) Excess\nIV) Franchise",
+    "options": {
+      "A": "I and III only",
+      "B": "I and IV only",
+      "C": "I, II and III only",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 26,
+    "question": "Authorized agents can be suspended if they are found to have breached the",
+    "options": {
+      "A": "PIAM regulations",
+      "B": "Inter-Company Agreement",
+      "C": "Code of practice and conduct",
+      "D": "Utmost good faith and integrity"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 27,
+    "question": "Which of the following is not a desirable physical risk factor for fire insurance ?",
+    "options": {
+      "A": "Sprinkler system",
+      "B": "Open fire burning in the vicinity",
+      "C": "Fire extinguishers",
+      "D": "Fire proof doors"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 28,
+    "question": "Which of the following statements are correct regarding insurance documents.\nI) Insurers are required by law to provide printed proposal forms to the public\nII) Sum insured is the maximum limit of liability under the policy\nIII) Cover note is evidence that a policy document has been issued\nIV) A renewal certificate is sometimes issued where upon renewal there are no changes to the policy terms and conditions",
+    "options": {
+      "A": "I and III only",
+      "B": "II and IV only",
+      "C": "II, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 29,
+    "question": "If it is intended to modify the terms and conditions of the policy, it is done by an",
+    "options": {
+      "A": "Exclusions",
+      "B": "Endorsement",
+      "C": "Conditions",
+      "D": "Modification"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 30,
+    "question": "A condition which has to be fulfilled if the contract is to remain valid is known as a condition",
+    "options": {
+      "A": "Conditions precedent to contract",
+      "B": "Conditions subsequent to contract",
+      "C": "Conditions precedent to liability",
+      "D": "Conditions subsequent to liability"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 31,
+    "question": "What is Cash-Before-Cover?",
+    "options": {
+      "A": "Coverage is provided even before premium is collected",
+      "B": "Insurer will not assume liabilities unless the premium for policies has been paid",
+      "C": "To consider and to approve appeals for exemptions from the terms of the regulations",
+      "D": "To issue, renew or extend certificates of Registration to approved persons"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 32,
+    "question": "In general, all claim forms seek the following information except",
+    "options": {
+      "A": "the identity of the insured and claimant",
+      "B": "the insured's interest in the loss",
+      "C": "the identity of the claimant's solicitors",
+      "D": "the extent of the loss"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 33,
+    "question": "Under a motor policy, the insurer can repudiate liability for a property damage claim in the following situations EXCEPT",
+    "options": {
+      "A": "there was no loss or damage reported by the insured",
+      "B": "the loss or damage was caused by a peril specifically excluded from the policy",
+      "C": "the insured and the claimant are two different persons",
+      "D": "the policy was rendered void due to a breach of policy condition or warranty"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 34,
+    "question": "Under section I of private motor car policy, the insurer undertakes to indemnify the insured against loss or damage to the motor vehicle caused by\nI) malicious act\nII) accidental collision or overturning, collision or overturning as a result of wear and tear\nIII) direct sea route across the straits between the island of Penang and the mainland\nIV) damage to property belonging to third parties",
+    "options": {
+      "A": "I, II and III only",
+      "B": "II, III and IV only",
+      "C": "I, III and IV only",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 35,
+    "question": "Which is the minimum motor cover made compulsory by the Road Transport Act 1987 for any motorist ?",
+    "options": {
+      "A": "Act only",
+      "B": "Third party",
+      "C": "Comprehensive",
+      "D": "Third party, fire and theft"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 36,
+    "question": "The insurer normally consider ______ as a last resort and therefore would try to bring about an out-of-court settlement unless it involves a huge claim or an import point of principle.",
+    "options": {
+      "A": "negotiation",
+      "B": "mediation",
+      "C": "litigation",
+      "D": "arbitration"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 37,
+    "question": "When the sum insured under a policy is inadequate as compared to the value of the property at the time of loss, insurers will involve the ______ condition.\nI) reinstatement\nII) average\nIII) subrogation\nIV) litigation",
+    "options": {
+      "A": "I and II only",
+      "B": "I and IV only",
+      "C": "III only",
+      "D": "II only"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 38,
+    "question": "On receipt of an intimation of a fire loss, the insurer need not ascertain",
+    "options": {
+      "A": "whether the policy is in force",
+      "B": "the perils causing the loss or damage",
+      "C": "the age of the policyholder",
+      "D": "whether premium due has been paid"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 39,
+    "question": "This provides for the signature on the policy by an authorized official of the insurer.",
+    "options": {
+      "A": "Heading",
+      "B": "Recital Clause",
+      "C": "Declaration",
+      "D": "Attestation Clause"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 40,
+    "question": "When informed of a claim by the policyholder, the agent must not\nI) inform the insurer immediately\nII) pass on to the insurer all information received from the policyholder\nIII) advise the policyholder of the requirements of the insurer in order to file a proper claims\nIV) assess the loss and advise the policyholder of the amount of settlements",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "II and IV only",
+      "D": "IV only"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 41,
+    "question": "______ is one of the method of settling a claim.",
+    "options": {
+      "A": "Good faith",
+      "B": "Subrogation",
+      "C": "Litigation",
+      "D": "Reinstatement"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 42,
+    "question": "The knock-for-knock agreement is an agreement which",
+    "options": {
+      "A": "provides an independent service for dealing with disputes between insurers and personal policyholders",
+      "B": "enables insurers to reduce legal and administrative expenses",
+      "C": "states the new terms and conditions to be imposed by the insurer",
+      "D": "indicates that a valid claim exists"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 43,
+    "question": "Arbitration is concerned with dispute between the claimant and the insurer over\nI) the facts of law\nII) the circumstances of the loss\nIII) the property which was the subject matter of the insurance\nIV) the amount of the loss",
+    "options": {
+      "A": "I and II only",
+      "B": "II and IV only",
+      "C": "I, II and III only",
+      "D": "IV only"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 44,
+    "question": "Exclusions are inserted into policies for the following reasons except",
+    "options": {
+      "A": "cover can be provided under more appropriate policies",
+      "B": "the risks are uninsurable",
+      "C": "the cover is not demanded by insured",
+      "D": "insurer requires additional premium for such cover"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 45,
+    "question": "Under the Inter-Company Agreement, agents are allowed to",
+    "options": {
+      "A": "issue or complete insurance policies",
+      "B": "settle or approve claim",
+      "C": "collect premiums",
+      "D": "conduct a loss survey"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 46,
+    "question": "Article IV of the Inter-Company Agreement on General Insurance Business (ICAGIB) member of PIAM shall not permit or authorize their agents to\nI) issue or complete insurance policies\nII) keep a complete and up-to-date record of all their agents\nIII) settle or approve insurance claims\nIV) provide the Board with any information concerning any of their agents as and when requested",
+    "options": {
+      "A": "I, II and III only",
+      "B": "I and III only",
+      "C": "II, III and IV only",
+      "D": "II and IV only"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 47,
+    "question": "What consists in the recital clause ?\nI) Insured has proposed to the company\nII) Proposal and declaration is basis of contract\nIII) Insured has paid or agreed to pay premium\nIV) Consists of the company's name and address",
+    "options": {
+      "A": "I and IV only",
+      "B": "II and III only",
+      "C": "I, II and III only",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 48,
+    "question": "Once there is a loss or damage to the property insured, the insurer has the following right:\nI) to pay the claims immediately\nII) to enter the building, take and keep possession of it\nIII) keep such property and examine, sort, arrange, remove or deal with it in any other manner\nIV) sell such property for the account of the owner",
+    "options": {
+      "A": "I, II and III only",
+      "B": "II, III and IV only",
+      "C": "All of the above",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 49,
+    "question": "Under a standard basic fire policy, insurance does not cover\nI) loss by theft, during or after fire\nII) fire and lightning\nIII) loss proximately caused by subterranean fire\nIV) explosion of gas used for illuminating and domestic purpose only",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I and III only",
+      "D": "III and IV only"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 50,
+    "question": "If the insured cancels the cover, in which case the insurer has to",
+    "options": {
+      "A": "refund the total premium",
+      "B": "refund the premium for the unexpired period according to short period scale",
+      "C": "refund to the insured a pro rata premium on demand",
+      "D": "none of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 51,
+    "question": "What is the objective of the Inter-Company Agreement ?",
+    "options": {
+      "A": "to promote and protect the interests of the general insurance industry",
+      "B": "to issue or complete insurance policies",
+      "C": "to conduct a loss survey or make loss adjustments",
+      "D": "to settle or approve insurance claims"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 52,
+    "question": "What is a tariff ?",
+    "options": {
+      "A": "to ensure that price competition among insurers will go below the economic level",
+      "B": "to determine the class rate and then adjust the rate upwards or downwards depending on the merits of the risk",
+      "C": "to ensure that price competition among insurers will not go below the economic level",
+      "D": "to set a minimum premium to be charged"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 53,
+    "question": "When underwriting an extra-hazardous risk, the following information will be required except",
+    "options": {
+      "A": "a completed proposal form",
+      "B": "risk inspection report",
+      "C": "past loss experience",
+      "D": "a new cover note"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 54,
+    "question": "______ to conduct an inspection on every member company as often as deems necessary.",
+    "options": {
+      "A": "Task force",
+      "B": "PIAM",
+      "C": "Inter-Company Agreement on agencies",
+      "D": "Board"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 55,
+    "question": "Given the following Short Period Premium Rates :\nTerm Not Exceeding | Proportion of Annual Rate\n1 week | 1/8\n1 month | 1/4\n2 month | 3/8\n3 month | 1/2\nIf an insured cancels his motor policy after the policy has been in force for 1 1/2 months, and his annual premium is RM1600, how much premium refund he is entitled to ?",
+    "options": {
+      "A": "RM200",
+      "B": "RM400",
+      "C": "RM600",
+      "D": "RM1000"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 56,
+    "question": "When approaching a prospective policyholder, the agent must not",
+    "options": {
+      "A": "identify the insurer",
+      "B": "surprise the prospective policyholder by calling when he is unprepared",
+      "C": "explain fully the essential provisions of the cover",
+      "D": "draw attention to any restriction and exclusions"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 57,
+    "question": "Under motor policy, if any event occurs which could result in claim, the insured should",
+    "options": {
+      "A": "notify the insurer as soon as possible",
+      "B": "notify or forward immediately any letter claim, writ, summons and process",
+      "C": "immediately notify the police",
+      "D": "all of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 58,
+    "question": "A claim notification from the insured under a fire policy must be done within",
+    "options": {
+      "A": "60 days",
+      "B": "30 days",
+      "C": "15 days",
+      "D": "7 days"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 59,
+    "question": "Which of the following is not commonly found in a motor proposal form?",
+    "options": {
+      "A": "Cubic Capacity of the vehicle",
+      "B": "Proposer's name",
+      "C": "Driving offences",
+      "D": "Weight of the driver"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 60,
+    "question": "______ are appointed by insurers to investigate and report on claims which are large and complicated.",
+    "options": {
+      "A": "Insurers",
+      "B": "Agents",
+      "C": "Solicitors",
+      "D": "Loss adjusters"
+    },
+    "answer": "D"
+  }
+]
